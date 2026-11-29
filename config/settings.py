@@ -25,7 +25,7 @@ SECRET_KEY = 'django-insecure-5lxyfr-tkix8g7&$at7ky(*8u2)b_iqt4%t8gz5%$gkzy$c%&@
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = ['*']
+ALLOWED_HOSTS = ALLOWED_HOSTS = ['steptep.pythonanywhere.com', 'localhost', '127.0.0.1']
 
 # Application definition
 
