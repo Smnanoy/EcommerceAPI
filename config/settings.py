@@ -123,6 +123,7 @@ REST_FRAMEWORK = {
     'PAGE_SIZE': 50,
 }
 
+DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
 
 # Email
 # https://docs.djangoproject.com/en/6.1/topics/email/#topic-email-configuration
